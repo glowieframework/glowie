@@ -38,7 +38,7 @@ class Users extends Model
      * Enable the use of UUIDs in the table.
      * @var bool
      */
-    protected $_uuid = false;
+    protected $_uuid = true;
 
     /**
      * Table retrievable fields.
@@ -67,7 +67,6 @@ class Users extends Model
      * @var array
      */
     protected $_casts = [
-        'id' => 'int',
         'created_at' => 'date',
         'updated_at' => 'date',
         'deleted_at' => 'date'

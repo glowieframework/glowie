@@ -22,7 +22,7 @@
     ],
     "require": {
         "php": "^7.4|^8.0",
-        "glowieframework/glowie-core": "^1.11"
+        "glowieframework/glowie-core": "^1.12"
     },
     "autoload": {
         "psr-4": {

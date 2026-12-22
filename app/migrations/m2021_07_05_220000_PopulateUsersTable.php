@@ -3,6 +3,7 @@
 namespace Glowie\Migrations;
 
 use Glowie\Core\Database\Migration;
+use Glowie\Models\Users;
 
 /**
  * Sample migration for Glowie application.
@@ -22,24 +23,25 @@ class m2021_07_05_220000_PopulateUsersTable extends Migration
      */
     public function run()
     {
-        return $this->db->table('users')
-            ->insert([
-                [
-                    'name' => 'Lorem Ipsum',
-                    'email' => 'lorem@ipsum.com',
-                    'password' => password_hash('123', PASSWORD_DEFAULT)
-                ],
-                [
-                    'name' => 'Jane Doe',
-                    'email' => 'janedoe@gmail.com',
-                    'password' => password_hash('jane@2021', PASSWORD_DEFAULT)
-                ],
-                [
-                    'name' => 'John Oliver',
-                    'email' => 'john_oliver@hotmail.com',
-                    'password' => password_hash('iloveburrito', PASSWORD_DEFAULT)
-                ]
-            ]);
+        $usersModel = new Users();
+
+        $usersModel->create([
+            'name' => 'Lorem Ipsum',
+            'email' => 'lorem@ipsum.com',
+            'password' => '123'
+        ]);
+
+        $usersModel->create([
+            'name' => 'Jane Doe',
+            'email' => 'janedoe@gmail.com',
+            'password' => 'jane@2021'
+        ]);
+
+        $usersModel->create([
+            'name' => 'John Oliver',
+            'email' => 'john_oliver@hotmail.com',
+            'password' => 'iloveburrito'
+        ]);
     }
 
     /**
@@ -48,7 +50,8 @@ class m2021_07_05_220000_PopulateUsersTable extends Migration
      */
     public function rollback()
     {
-        return $this->forge->table('users')
-            ->truncate();
+        $usersModel = new Users();
+
+        return $usersModel->whereNotNull('id')->delete();
     }
 }

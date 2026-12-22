@@ -24,7 +24,7 @@ class m2021_07_05_210000_CreateUsersTable extends Migration
     public function run()
     {
         return $this->forge->table('users')
-            ->id()
+            ->uuid()
             ->createColumn('name', Skeleton::TYPE_STRING, 255)
             ->createColumn('email', Skeleton::TYPE_STRING, 255)->unique('email')
             ->createColumn('password', Skeleton::TYPE_TEXT)

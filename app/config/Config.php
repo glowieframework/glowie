@@ -54,8 +54,11 @@ return [
         // Enable error logging
         'logging' => true,
 
-        // Error log file location
-        'file' => storage_path('error.log')
+        // Error log files location
+        'path' => storage_path('logs'),
+
+        // Ignore deprecated warnings
+        'ignore_deprecations' => true
 
     ],
 
@@ -65,7 +68,7 @@ return [
         // Session cookie name
         'name' => 'app_session',
 
-        // Unused session lifetime
+        // Unused session lifetime (in seconds)
         'lifetime' => 120,
 
         // Number of requests when to run the garbage collector
@@ -78,7 +81,10 @@ return [
         'secure' => false,
 
         // Restrict session access to the HTTP protocol only
-        'restrict' => true
+        'restrict' => true,
+
+        // Restrict session cookies to the same site
+        'same_site' => true
 
     ],
 
@@ -143,7 +149,7 @@ return [
 
             // Password field name
             'password_field' => 'password'
-        ]
+        ],
 
     ],
 
@@ -165,7 +171,10 @@ return [
         'table' => 'queue',
 
         // Max attempts to retry failed jobs
-        'max_attempts' => 3
+        'max_attempts' => 3,
+
+        // Delay time to keep successful jobs in the queue table (in seconds)
+        'keep_log' => \Glowie\Core\Queue\Queue::DELAY_DAY
 
     ],
 
@@ -208,7 +217,7 @@ return [
         'max_age' => 0,
 
         // Allow credentials to be exposed
-        'allow_credentials' => false
+        'allow_credentials' => true
 
     ],
 
