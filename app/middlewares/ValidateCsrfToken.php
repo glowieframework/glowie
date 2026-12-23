@@ -23,6 +23,9 @@ class ValidateCsrfToken extends Middleware
      */
     public function handle()
     {
+        // Skips read-only requests
+        if (request()->isGet() || request()->isHead() || request()->isOptions()) return true;
+
         // Checks the Sec-Fetch-Site header
         $header = request()->getHeader('Sec-Fetch-Site');
         if ($header === 'same-origin' || $header === 'same-site') return true;

@@ -21,8 +21,11 @@ class SendMail extends Job
      */
     public function run()
     {
+        // Accepts the data as an array or object
+        $data = is_array($this->data) ? element($this->data) : $this->data;
+
         $mail = new Mailer();
-        $mail->addTo($this->data->email);
-        $mail->send($this->data->subject, $this->data->message);
+        $mail->addTo($data->email);
+        $mail->send($data->subject, $data->message);
     }
 }
