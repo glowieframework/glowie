@@ -13,6 +13,7 @@ use Glowie\Core\Http\Response;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/forms-and-data/csrf-protection
  */
 class ValidateCsrfToken extends Middleware
 {
@@ -23,18 +24,18 @@ class ValidateCsrfToken extends Middleware
      */
     public function handle()
     {
-        // Skips read-only requests
-        if (request()->isGet() || request()->isHead() || request()->isOptions()) return true;
+        // Skips HEAD or OPTIONS requests
+        if (request()->isHead() || request()->isOptions()) return true;
 
         // Checks the Sec-Fetch-Site header
         $header = request()->getHeader('Sec-Fetch-Site');
         if ($header === 'same-origin' || $header === 'same-site') return true;
 
-        // Retrieves the token from POST field or header
-        $token = $this->post->_token ?? request()->getHeader('X-CSRF-TOKEN');
+        // Retrieves the token from body or header
+        $token = request()->get('_token', request()->getHeader('X-CSRF-TOKEN'));
 
         // Validates the token
-        if (empty($token)) return false;
+        if (is_empty($token)) return false;
         return request()->checkCsrfToken($token);
     }
 

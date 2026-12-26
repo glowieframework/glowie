@@ -10,6 +10,7 @@ namespace Glowie\Helpers;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/view-helpers
  */
 class Helpers
 {

@@ -3,6 +3,7 @@
 /*
     --------------------------------
     Application configuration
+    See: https://glowie.gabrielsilva.dev.br/docs/latest/getting-started/app-configuration
     --------------------------------
     In this file you can define your global application configuration.
     Some settings are retrieved from the environment config file. Be sure to rename ".env.example" to ".env" first.

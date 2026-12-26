@@ -13,6 +13,7 @@ use Glowie\Core\Database\Skeleton;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/migrations
  */
 class m2021_07_05_210000_CreateUsersTable extends Migration
 {

@@ -13,7 +13,7 @@ use Glowie\Core\CLI\Scheduler;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
- * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/cli
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/task-scheduling
  */
 class Schedule extends Command
 {

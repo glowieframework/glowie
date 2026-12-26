@@ -14,6 +14,7 @@ use Glowie\Core\Tools\Authorizator;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/authentication
  */
 class AuthenticateApi extends Middleware
 {
@@ -35,7 +36,7 @@ class AuthenticateApi extends Middleware
         $token = $auth->getBearer() ?? $auth->getToken();
 
         // Checks if the token exists
-        if (!$token) return false;
+        if (is_empty($token)) return false;
 
         // Authorizes the token
         return $auth->authorize($token);

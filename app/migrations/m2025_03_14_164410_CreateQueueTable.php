@@ -25,7 +25,7 @@ class m2025_03_14_164410_CreateQueueTable extends Migration
     protected $database = 'default';
 
     /**
-     * Cache table name (from your app configuration).
+     * Queue table name (from your app configuration).
      * @var string
      */
     private $table = 'queue';

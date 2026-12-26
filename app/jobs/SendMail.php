@@ -12,6 +12,8 @@ use Glowie\Core\Tools\Mailer;
  * @author Glowie
  * @copyright Copyright (c) Glowie
  * @license MIT
+ * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/queues
  */
 class SendMail extends Job
 {

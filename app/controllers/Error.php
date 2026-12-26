@@ -10,6 +10,7 @@ namespace Glowie\Controllers;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/error-handling
  */
 class Error extends BaseController
 {

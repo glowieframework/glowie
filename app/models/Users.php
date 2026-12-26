@@ -12,6 +12,7 @@ use Glowie\Core\Database\Model;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docslatest/forms-and-data/models
  */
 class Users extends Model
 {

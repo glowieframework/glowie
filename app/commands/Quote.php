@@ -12,6 +12,7 @@ use Glowie\Core\CLI\Command;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/cli
  */
 class Quote extends Command
 {

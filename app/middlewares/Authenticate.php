@@ -13,6 +13,7 @@ use Glowie\Core\Http\Response;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/authentication
  */
 class Authenticate extends Middleware
 {

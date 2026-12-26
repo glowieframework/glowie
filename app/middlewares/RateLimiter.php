@@ -13,6 +13,7 @@ use Glowie\Core\Http\Response;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/basic-application-modules/middlewares
  */
 class RateLimiter extends Middleware
 {

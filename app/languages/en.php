@@ -3,6 +3,7 @@
 /*
     ---------------------------------------
     Application internationalization file
+    See: https://glowie.gabrielsilva.dev.br/docs/latest/extra/internationalization
     ---------------------------------------
     In this folder you can setup internationalization strings for multilanguage applications.
     Check Glowie docs to know how to get started.

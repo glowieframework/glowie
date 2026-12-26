@@ -13,6 +13,7 @@ use Glowie\Models\Users;
  * @copyright Copyright (c) Glowie
  * @license MIT
  * @link https://glowie.gabrielsilva.dev.br
+ * @see https://glowie.gabrielsilva.dev.br/docs/latest/extra/migrations
  */
 class m2021_07_05_220000_PopulateUsersTable extends Migration
 {
